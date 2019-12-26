@@ -1,6 +1,6 @@
 
 
-# S02E16
+# S02E16 ( _Validating parameters _)
 
 Validação de entrada de parâmetros
 
